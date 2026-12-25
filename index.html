@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أخبار تك</title>
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: 'Traditional Arabic', Tahoma, Arial, sans-serif; background:#fff; color:#1a1a1a; line-height:1.7; }
+  .breaking { background:#5f6f3a; color:#fff; padding:8px 20px; font-size:0.95em; }
+  .breaking b { background:#fff; color:#5f6f3a; padding:2px 10px; margin-left:10px; }
+  .topbar { border-bottom:1px solid #ddd; padding:6px 20px; font-size:0.85em; color:#666; display:flex; justify-content:space-between; }
+  header { text-align:center; padding:22px 10px 14px; }
+  header h1 { margin:0; font-family: Georgia, 'Times New Roman', serif; font-size:3em; color:#5f6f3a; letter-spacing:1px; }
+  header p { margin:4px 0 0; color:#777; font-size:0.9em; }
+  nav { border-top:2px solid #5f6f3a; border-bottom:1px solid #ccc; text-align:center; background:#fafafa; }
+  nav a { display:inline-block; padding:12px 16px; color:#5f6f3a; text-decoration:none; font-weight:bold; font-size:0.95em; }
+  nav a:hover { background:#5f6f3a; color:#fff; }
+  main { max-width:1150px; margin:25px auto; padding:0 15px; display:grid; grid-template-columns:3fr 1fr; gap:30px; }
+  .top-story { display:grid; grid-template-columns:2fr 1fr; gap:20px; border-bottom:1px solid #ddd; padding-bottom:25px; margin-bottom:25px; }
+  .top-story .img { background:#e3e8d3; height:280px; display:flex; align-items:center; justify-content:center; color:#555; }
+  .top-story h2 { margin:0 0 10px; font-size:1.9em; line-height:1.4; color:#5f6f3a; }
+  .side-news { border-right:1px solid #ddd; padding-right:15px; }
+  .side-news .item h3 { font-size:1em; }
+  .meta { font-size:0.8em; color:#888; margin-bottom:6px; }
+  .columns { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:25px; }
+  .item { border-bottom:1px solid #eee; padding-bottom:12px; margin-bottom:12px; }
+  .item h3 { margin:0 0 6px; font-size:1.1em; line-height:1.5; }
+  .item h3 a { color:#1a1a1a; text-decoration:none; }
+  .item h3 a:hover { color:#5f6f3a; }
+  .section-title { border-right:5px solid #5f6f3a; padding-right:10px; margin:0 0 15px; color:#5f6f3a; font-size:1.2em; }
+  aside { background:#f7f8f3; padding:15px; align-self:start; }
+  aside ol { margin:0; padding-right:20px; }
+  aside li { margin-bottom:12px; }
+  aside li a { color:#1a1a1a; text-decoration:none; }
+  footer { background:#5f6f3a; color:#e6ebd8; text-align:center; padding:20px; margin-top:40px; font-size:0.9em; }
+  @media (max-width:800px){ main{ grid-template-columns:1fr; } .top-story{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<div class="breaking"><b>عاجل</b> نص الخبر العاجل يكتب هنا</div>
+
+<div class="topbar">
+  <span>القاهرة</span>
+  <span>أخبار السياسة</span>
+</div>
+
+<header>
+  <h1>أخبار تك</h1>
+  <p>موقعك لأخبار السياسة</p>
+</header>
+
+<nav>
+  <a href="#">الرئيسية</a>
+  <a href="#egypt">مصر</a>
+  <a href="#local">سياسة محلية</a>
+  <a href="#arab">عربي</a>
+  <a href="#world">دولي</a>
+  <a href="#opinion">رأي</a>
+  <a href="#analysis">تحليلات</a>
+  <a href="#video">فيديو</a>
+</nav>
+
+<main>
+  <div>
+    <section class="top-story">
+      <div>
+        <div class="meta">القاهرة · منذ ساعة</div>
+        <h2>عنوان الخبر الرئيسي يكتب هنا</h2>
+        <p>هنا تكتب مقدمة الخبر الرئيسي. هذا نص تجريبي يستبدل بخبر حقيقي.</p>
+        <div class="img" style="margin-top:15px">مكان الصورة</div>
+      </div>
+      <div class="side-news">
+        <div class="item"><div class="meta">القاهرة · منذ ساعتين</div><h3><a href="#">عنوان خبر جانبي تجريبي</a></h3></div>
+        <div class="item"><div class="meta">بيروت · منذ 3 ساعات</div><h3><a href="#">عنوان خبر جانبي تجريبي</a></h3></div>
+        <div class="item"><div class="meta">واشنطن · منذ 4 ساعات</div><h3><a href="#">عنوان خبر جانبي تجريبي</a></h3></div>
+      </div>
+    </section>
+
+    <div class="columns">
+      <section id="egypt">
+        <h2 class="section-title">مصر</h2>
+        <div class="item"><div class="meta">القاهرة · منذ ساعتين</div><h3><a href="#">عنوان خبر مصري تجريبي</a></h3></div>
+        <div class="item"><div class="meta">القاهرة · منذ 3 ساعات</div><h3><a href="#">عنوان خبر مصري تجريبي</a></h3></div>
+        <div class="item"><div class="meta">الإسكندرية · منذ 5 ساعات</div><h3><a href="#">عنوان خبر مصري تجريبي</a></h3></div>
+      </section>
+
+      <section id="arab">
+        <h2 class="section-title">عربي</h2>
+        <div class="item"><div class="meta">بيروت · منذ ساعة</div><h3><a href="#">عنوان خبر عربي تجريبي</a></h3></div>
+        <div class="item"><div class="meta">الرياض · منذ ساعتين</div><h3><a href="#">عنوان خبر عربي تجريبي</a></h3></div>
+        <div class="item"><div class="meta">تونس · منذ 4 ساعات</div><h3><a href="#">عنوان خبر عربي تجريبي</a></h3></div>
+      </section>
+
+      <section id="world">
+        <h2 class="section-title">دولي</h2>
+        <div class="item"><div class="meta">واشنطن · منذ ساعة</div><h3><a href="#">عنوان خبر دولي تجريبي</a></h3></div>
+        <div class="item"><div class="meta">لندن · منذ ساعتين</div><h3><a href="#">عنوان خبر دولي تجريبي</a></h3></div>
+        <div class="item"><div class="meta">باريس · منذ 3 ساعات</div><h3><a href="#">عنوان خبر دولي تجريبي</a></h3></div>
+      </section>
+    </div>
+
+    <section id="opinion" style="margin-top:30px">
+      <h2 class="section-title">رأي</h2>
+      <div class="item"><div class="meta">اسم الكاتب</div><h3><a href="#">عنوان مقال رأي تجريبي</a></h3></div>
+    </section>
+
+    <section id="local"></section>
+    <section id="analysis"></section>
+    <section id="video"></section>
+  </div>
+
+  <aside>
+    <h2 class="section-title">الأكثر قراءة</h2>
+    <ol>
+      <li><a href="#">عنوان الخبر الأكثر قراءة الأول</a></li>
+      <li><a href="#">عنوان الخبر الأكثر قراءة الثاني</a></li>
+      <li><a href="#">عنوان الخبر الأكثر قراءة الثالث</a></li>
+      <li><a href="#">عنوان الخبر الأكثر قراءة الرابع</a></li>
+      <li><a href="#">عنوان الخبر الأكثر قراءة الخامس</a></li>
+    </ol>
+  </aside>
+</main>
+
+<footer>
+  <p>جميع الحقوق محفوظة، أخبار تك</p>
+</footer>
+
+</body>
+</html>
